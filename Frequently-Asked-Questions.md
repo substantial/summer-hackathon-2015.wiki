@@ -54,6 +54,9 @@ Talk to Mike or Heather.  I think all the Oculus Rifts are claimed at this point
 
 Thursday 9am at Substantial North.  Friday we're doing presentations at Northwest Film Forum
 
+**Q: How long should our presentations be?**
+
+Since we have 10 teams to present on Friday, please try to keep your presentation to around 5 minutes. 
 
 **Q: What should our presentations look like?**
 
