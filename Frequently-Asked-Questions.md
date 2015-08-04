@@ -1,6 +1,6 @@
 # Frequently asked questions about the hackathon
 
-**Q: I work in Substantial north and I'm not particpating. What do I do?**
+**Q: I work in Substantial north and I'm not participating. What do I do?**
 
 It's going to be noisy with the hackathon taking over North and the conference rooms there. Feel free to head to South for the day. There should be enough room, quiet and equipment for you there.
 
