@@ -1,4 +1,4 @@
-# Frequently asked questions about the hackathon
+# Frequently asked questions we wish people would ask about the hackathon
 
 **Q: I work in Substantial north and I'm not participating. What do I do?**
 
@@ -29,7 +29,7 @@ No. Go it alone if you like.
 
 No. It's meant to be a suggestion or prompt. But it would be definitely cool if you incorporated the theme in some way.
 
-Here's a link to the [theme generator](http://substantial.github.io/substantial-hackathon-theme-generator/).
+Here's a link to the [theme generator](http://substantial.github.io/summer-hackathon-2015/).
 
 
 **Q: I need some specific piece of Substantial gear for my project.  Who should I talk to?**
