@@ -1,4 +1,4 @@
-# Frequently asked questions we wish people would ask about the hackathon
+# Frequently asked questions about the hackathon (and questions we think people will ask)
 
 **Q: I work in Substantial north and I'm not participating. What do I do?**
 
