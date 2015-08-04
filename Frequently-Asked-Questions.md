@@ -20,7 +20,7 @@ No. Go it alone if you like.
 
 **Q: Is the theme mandatory?**
 
-No. It's meant to be a suggestion or prompt.  We'd rather you participate and not fit the theme than not participate.  But it would be definitely cool if you encorporated the theme in some way.
+No. It's meant to be a suggestion or prompt. But it would be definitely cool if you incorporated the theme in some way.
 
 Here's a link to the [theme generator](http://substantial.github.io/substantial-hackathon-theme-generator/).
 
@@ -56,3 +56,5 @@ You can't go wrong by answering:
 - What was hard?
 - What did you learn?
 - What would you do next?
+
+But it doesn't have to look like anything specific. We'll have a projector if you want show your work, and a table if you want to display it instead. If you need a whiteboard or something else, just let us know! 
