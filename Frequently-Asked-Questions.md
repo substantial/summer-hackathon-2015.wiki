@@ -1,0 +1,58 @@
+# Frequently asked questions about the hackathon
+
+
+**Q: I'm not a software developer or designer. What can I do?**
+
+There's no rule that says the output of this hackathon should be software. A lot of people on the hackathon committee think that non-dev/design projects might even be more interesting than regular ones.  We highly encourage you to participate if you want to.  
+
+If you want to join a team that is making software, have no fear! Even traditional software dev teams may need writers, market researchers, testers, presenters, directors and so on.
+
+
+**Q: Where do I sign up?**
+
+https://docs.google.com/spreadsheets/d/1RM5vAVjrrTEUitayr3kJppMl7GAfLRPINP7_191HmsU/edit#gid=0
+
+
+**Q: Do I need to join a team?**
+
+No. Go it alone if you like.
+
+
+**Q: Is the theme mandatory?**
+
+No. It's meant to be a suggestion or prompt.  We'd rather you participate and not fit the theme than not participate.  But it would be definitely cool if you encorporated the theme in some way.
+
+Here's a link to the [theme generator](http://substantial.github.io/substantial-hackathon-theme-generator/).
+
+
+**Q: I need some specific piece of Substantial gear for my project.  Who should I talk to?**
+
+Talk to Mike or Heather.  I think all the Oculus Rifts are claimed at this point, but we can figure out how to share equipment for the day of the hackathon as well.
+
+
+**Q: What can my team do before the event?**
+
+- Get together and make a plan.
+- Setup a github repo
+- Get your app store certs
+- Register your Android keystores
+- Download Xcode, Unity, SDKs you'll need, etc.
+- Do a dry run to make sure your builds work
+- Do some whiteboarding
+- Start your presentation
+- Write some open-source software that you plan to use during the event
+
+
+**Q: When is it happening?**
+
+Thursday 9am at Substantial North.  Friday we're doing presentations at Northwest Film Forum
+
+
+**Q: What should our presentations look like?**
+
+You can't go wrong by answering:
+- What did you do?
+- How did you do it?
+- What was hard?
+- What did you learn?
+- What would you do next?
